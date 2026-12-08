@@ -1,0 +1,14 @@
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> 
+= RESTART: C:/Users/USER/Downloads/Gene Expression Programming in Estimating Software Effort.py
+Best Effort Estimation Equation:
+Effort = 1 * KLOC 5
+Fitness: 0
+
+Predicted Effort:
+KLOC: 2 Actual: 10 Predicted: 10
+KLOC: 4 Actual: 20 Predicted: 20
+KLOC: 6 Actual: 30 Predicted: 30
+KLOC: 8 Actual: 40 Predicted: 40
+KLOC: 10 Actual: 50 Predicted: 50
